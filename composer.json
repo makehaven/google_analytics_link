@@ -1,0 +1,9 @@
+{
+    "name": "makehaven/google_analytics_link",
+    "description": "Adds a tab to nodes linking to their Google Analytics page.",
+    "type": "drupal-custom-module",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "drupal/core": "^10 || ^11"
+    }
+}

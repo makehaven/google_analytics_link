@@ -1,0 +1,7 @@
+view node analytics link:
+  title: 'View Node Analytics Link'
+  description: 'Access the Google Analytics link tab on content.'
+administer google analytics link:
+  title: 'Administer Google Analytics Link'
+  description: 'Configure Google Analytics Link settings.'
+  restrict access: true

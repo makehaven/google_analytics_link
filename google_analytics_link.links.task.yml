@@ -1,0 +1,5 @@
+google_analytics_link.analytics_tab:
+  route_name: google_analytics_link.analytics
+  title: 'Analytics'
+  base_route: entity.node.canonical
+  weight: 20

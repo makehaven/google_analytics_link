@@ -1,0 +1,16 @@
+google_analytics_link.analytics:
+  path: '/node/{node}/analytics'
+  defaults:
+    _controller: '\Drupal\google_analytics_link\Controller\GoogleAnalyticsLinkController::gotoAnalytics'
+    _title: 'Analytics'
+  requirements:
+    _permission: 'view node analytics link'
+    node: \d+
+
+google_analytics_link.settings:
+  path: '/admin/config/services/google-analytics-link'
+  defaults:
+    _form: '\Drupal\google_analytics_link\Form\GoogleAnalyticsLinkSettingsForm'
+    _title: 'Google Analytics Link Settings'
+  requirements:
+    _permission: 'administer google analytics link'

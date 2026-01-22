@@ -1,0 +1,5 @@
+google_analytics_link.settings:
+  title: 'Google Analytics Link'
+  description: 'Configure Google Analytics Link IDs.'
+  parent: system.admin_config_services
+  route_name: google_analytics_link.settings
