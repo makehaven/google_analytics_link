@@ -1,6 +1,6 @@
 name: 'Google Analytics Link'
 type: module
 description: 'Adds a tab to nodes linking to their Google Analytics page.'
-package: Custom
+package: Makerspace
 core_version_requirement: ^10 || ^11
 configure: google_analytics_link.settings
